@@ -5,6 +5,19 @@ section,footer{padding-block:5vw;border-top:1.5px solid}.head{display:flex;align
 @media(max-width:920px){nav{gap:16px}.brand{font-size:20px}.intro p{font-size:22px}.hero{min-height:500px}.intro .row{gap:18px}.intro .btn{padding:15px}.eyebrow{font-size:12px}}
 @media(max-width:780px){header{height:68px;position:relative;z-index:2}.mobile{display:block;font-size:25px}.links{gap:18px}header .btn,nav{display:none}nav.open{display:flex;position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:stretch;background:#f6f4ec;padding:28px 5vw;border-block:1px solid;font-size:22px}.hero{display:flex;flex-direction:column;align-items:stretch}.intro{padding:46px 0 0}.intro .row{margin-top:25px}h1{font-size:26vw;margin:14px 0}.art{width:99%;max-width:520px;margin:0 auto}.grid,.people{grid-template-columns:1fr}.person img{height:85vw}.paper{display:block}.paper h3,.paper a{margin-top:15px}.head{margin-bottom:30px;align-items:start;flex-wrap:wrap}.head small{display:none}section,.page,footer{padding-block:44px}.gallery img{height:65vw}footer .grid{gap:30px}footer .row{gap:20px}.filters>*{padding:12px 8px}.intro p{max-width:20em;font-size:5vw}.btn{font-size:14px}.intro .under{font-size:14px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}.art:hover .brain{transform:none}}
+
+.vik-profile .lab-runner{cursor:pointer}
+.vik-profile .runner-sprite{cursor:grab}
+.vik-profile .lab-runner.in-hand .runner-sprite{cursor:grabbing}
+.vik-pops{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:3;image-rendering:pixelated}
+.vik-call{position:absolute;z-index:4;transform:translate(-50%,-100%);padding:5px 9px;border:2px solid #201a32;background:#fff7e0;color:#272035;white-space:nowrap;font:900 clamp(12px,1vw,16px)/1.16 "Courier New","PingFang HK",monospace;box-shadow:2px 3px 0 #221b31;pointer-events:none}
+.vik-call::after{content:"";position:absolute;left:calc(50% - 3px);bottom:-6px;width:7px;height:7px;transform:rotate(45deg);background:inherit;border-right:2px solid #201a32;border-bottom:2px solid #201a32}
+.vik-call.big-pet{background:#ffdc5b;font-size:clamp(16px,1.38vw,21px);letter-spacing:.02em;box-shadow:3px 4px 0 #291a34,0 0 0 2px #fff5c9}
+.vik-profile .cat-critical .runner-sprite{filter:drop-shadow(2px 2px 0 #613463) drop-shadow(0 0 6px #ffcd43)}
+.vik-profile .cat-critical:after{content:"";position:absolute;inset:0;z-index:5;pointer-events:none;box-shadow:inset 0 0 0 3px #ffdf72,inset 0 0 18px #fa992dbd}
+@media(prefers-reduced-motion:reduce){.vik-profile .cat-critical:after{box-shadow:none}}
+
+
 </style>
 <div id="site"></div>
 <template id="poster">
@@ -21,4 +34,4 @@ section,footer{padding-block:5vw;border-top:1.5px solid}.head{display:flex;align
 <rect x="440" y="351" width="78" height="78" fill="#ffc327" transform="rotate(16 479 390)"/>
 <circle cx="591" cy="307" r="18"/><use href="#plus" x="57" y="212"/><use href="#plus" x="589" y="492"/><use href="#plus" x="250" y="43"/>
 </svg></template>
-<script src="papers.js"></script><script src="arcade-v12.js"></script><script src="app-v12.js"></script></html>
+<script src="papers.js"></script><script src="arcade-v12.js"></script><script src="app-v13.js"></script></html>
